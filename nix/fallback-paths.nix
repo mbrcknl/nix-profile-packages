@@ -1,3 +1,3 @@
 {
-  aarch64-darwin = "/nix/store/5rklqichbwfvzjvd389xq3p6gi4wj6s9-nix-2.36.0";
+  aarch64-darwin = "/nix/store/z7j2qwim2yla10wpy52bww03gnxa7mfc-nix-2.36.0";
 }
